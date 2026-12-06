@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__Bland_MCP__send_call",
+      "mcp__Bland_MCP__wait_for_call",
+      "mcp__Bland_MCP__get_call_log"
+    ]
+  }
+}
