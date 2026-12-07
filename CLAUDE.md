@@ -23,6 +23,14 @@ Cosa scrivere nel campo task (la voce sa SOLO quello che scrivi lì):
 - Dopo: wait_for_call, leggi la trascrizione, scrivi in chat cosa è stato deciso.
 - Cose importanti: se Daniele non risponde, NON farle e scrivilo.
 
+## Chiamate ai clienti (preventivi)
+- Daniele può dare il numero di un cliente: allora si chiama quel numero, solo per il preventivo.
+- SEMPRE in inglese, anche se il numero è italiano (Daniele: "sempre in inglese"):
+  language "babel-en", first_sentence "Hi sir", voce Sloane, stesse regole di tono e task di sopra.
+- L'assistente dice di essere un assistente virtuale (AI). Non promette disponibilità (il calendario non è collegato).
+  Non prende pagamenti né dati di carte. Per prenotare: email villamammamalcesine@gmail.com.
+- Prezzi diretti a notte: Alfa 171, Bravo 108, Charlie 113 (maggio, stima); tassa di soggiorno 2 euro a persona a notte.
+
 ## Altri numeri
 - Chiama SOLO Daniele. Unica eccezione: il fratello (+34604835959), solo per la
   commissione del regalo di Natale, in inglese, max 2 minuti, nessuna informazione
