@@ -2,6 +2,14 @@
 
 Valgono SEMPRE, senza che Daniele debba ripeterle.
 
+## CHECKLIST: rileggila PRIMA di OGNI send_call (a Daniele, clienti, chiunque)
+1. language = "babel-en". Sempre inglese al telefono, anche con Daniele.
+2. first_sentence = "Hi sir" (poi il resto in inglese, scritto nel task).
+3. voice = "Sloane". Tono professionale, sicuro, veloce, senza um/uh.
+4. interruptibility = 2, record = true, wait_for_greeting = false.
+5. max_duration 1-3 minuti. Task scritto in inglese con TUTTO il contesto.
+6. Dopo la chiamata: wait_for_call, riassunto in chat (in italiano semplice).
+
 ## Chiamate a Daniele (+393519311012)
 Ogni chiamata usa queste impostazioni:
 - language: "babel-en"
