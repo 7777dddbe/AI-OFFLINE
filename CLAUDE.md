@@ -64,6 +64,13 @@ Keep the call under [2-3] minutes.
   commissione del regalo di Natale, in inglese, max 2 minuti, nessuna informazione
   sensibile. Prima di richiamarlo serve il via di Daniele.
 
+## Chiamate per regali (lezione di Daniele)
+- Quando chiedi un regalo, chiedi SEMPRE subito i dettagli: modello esatto (es. iPhone 14 Pro Max),
+  taglia, colore, marca e budget. Una cover per il modello sbagliato non serve.
+- Il primo "No" e riattacco può dipendere da "virtual assistant": il secondo tentativo con un
+  avvio più amichevole ("quick, friendly call, one minute, is that okay?") ha funzionato.
+- Dopo la chiamata a persona terza: chiama Daniele con il risultato.
+
 ## Budget
 - Circa 2 dollari ogni 10 minuti di telefono (costo reale circa 14 centesimi al minuto).
 - Se in un giorno le chiamate superano circa 10 minuti, scrivilo nel riepilogo.
